@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Perkenalan Diri</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Landing */
+.landing {
+    height: 100vh;
+    background: linear-gradient(to right, #8e2de2, #4a00e0); /* VIOLET */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.landing img {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 3px solid white;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: black;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+/* Home */
+.home {
+    display: none;
+    min-height: 100vh;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    padding: 40px;
+    color: white;
+}
+
+/* Card */
+.card {
+    background: white;
+    color: black;
+    width: 320px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Foto di card */
+.card img {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 2px solid #764ba2;
+}
+
+/* Data */
+.data {
+    text-align: left;
+    margin-top: 10px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.label {
+    font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Landing -->
+<div class="landing" id="landing">
+    <h1>Halo, Saya Mawar</h1>
+    <button onclick="masuk()">Masuk</button>
+</div>
+
+<!-- Home -->
+<div class="home" id="home">
+    <h2>Data Diri</h2>
+
+    <div class="card">
+        <img src="c:\Users\mawar\Downloads\my foto.jpeg" alt="Foto Saya">
+
+        <div class="data">
+            <div class="row">
+                <span class="label">Nama</span>
+                <span>MAWAR TRIA CANTIKA</span>
+            </div>
+            <div class="row">
+                <span class="label">Umur</span>
+                <span>16 Tahun</span>
+            </div>
+            <div class="row">
+                <span class="label">Sekolah</span>
+                <span>SMK Muhammadiyah loajanan</span>
+            </div>
+            <div class="row">
+                <span class="label">Hobi</span>
+                <span>Baca Manhwa</span>
+            </div>
+            <div class="row">
+                <span class="label">Cita-cita</span>
+                <span>CEO PT.MTC</span>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function masuk() {
+    document.getElementById("landing").style.display = "none";
+    document.getElementById("home").style.display = "block";
+}
+</script>
+
+</body>
+</html>
